@@ -9,14 +9,14 @@
 
 ### Encuentro 13/04
 
-Presentación del equipo.
-Presentación del proyecto anterior como referencia.
-Consideración y discusión sobre el cambio de diseño y la mejora de la accesibilidad del proyecto.
-Debate sobre las herramientas que se utilizarán en esta primera etapa.
+* Presentación del equipo.
+* Presentación del proyecto anterior como referencia.
+* Consideración y discusión sobre el cambio de diseño y la mejora de la accesibilidad del proyecto.
+* Debate sobre las herramientas que se utilizarán en esta primera etapa.
 
 ### Encuentro 20/04
 
-Presentación de posible maqueta.
-Debate sobre Logo y colores para mejorar la accesibilidad.
-Definimos los aspectos más relevantes del protecto web.
-
+* Presentación de posible maqueta.
+* Debate sobre Logo y colores para mejorar la accesibilidad.
+* Definimos los aspectos más relevantes del protecto web.
+* Definimos el entorno de trabajo.
