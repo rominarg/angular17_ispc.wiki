@@ -1,6 +1,7 @@
-# PROYECTO Travel Dreams
 
-## Proyecto integrador del módulo Programador Web - TSDWAD - 2023 Técnicatura Superior en Desarrollo Web y Aplicaciones Digitales del ISPC.
+# PROYECTO Travel Dreams | Técnicatura Superior en Desarrollo Web y Aplicaciones Digitales del ISPC.
+
+## Proyecto integrador del módulo Programador Web - TSDWAD - 2023
 
 
 ***
@@ -15,6 +16,9 @@
 * Debate sobre las herramientas que se utilizarán en esta primera etapa.
 
 Presentes:
+Valenzuela, Juan Gabriel Soto 
+Fernandez, Claudio Ranses
+Romina Gabriela Navarrete
 
 ### Encuentro 20/04
 
@@ -24,3 +28,6 @@ Presentes:
 * Definimos el entorno de trabajo.
 
 Presentes:
+Valenzuela, Juan Gabriel Soto 
+Fernandez, Claudio Ranses
+Romina Gabriela Navarrete
