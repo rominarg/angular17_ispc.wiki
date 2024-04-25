@@ -15,10 +15,13 @@
 * Consideración y discusión sobre el cambio de diseño y la mejora de la accesibilidad del proyecto.
 * Debate sobre las herramientas que se utilizarán en esta primera etapa.
 
-Presentes:
+Presentes:  
 Valenzuela, Juan Gabriel Soto  
 Fernandez, Claudio Ranses  
 Romina Gabriela Navarrete  
+Oro, Elias  
+González, Natalia  
+Cascallares, Facundo  
 
 
 ### Encuentro 20/04
@@ -28,7 +31,10 @@ Romina Gabriela Navarrete
 * Definimos los aspectos más relevantes del protecto web.
 * Definimos el entorno de trabajo.
 
-Presentes:
+Presentes:  
 Valenzuela, Juan Gabriel Soto  
 Fernandez, Claudio Ranses  
 Romina Gabriela Navarrete  
+Oro, Elias  
+González, Natalia  
+Cascallares, Facundo  
