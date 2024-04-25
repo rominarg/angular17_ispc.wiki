@@ -14,9 +14,13 @@
 * Consideración y discusión sobre el cambio de diseño y la mejora de la accesibilidad del proyecto.
 * Debate sobre las herramientas que se utilizarán en esta primera etapa.
 
+Presentes:
+
 ### Encuentro 20/04
 
 * Presentación de posible maqueta.
 * Debate sobre Logo y colores para mejorar la accesibilidad.
 * Definimos los aspectos más relevantes del protecto web.
 * Definimos el entorno de trabajo.
+
+Presentes:
