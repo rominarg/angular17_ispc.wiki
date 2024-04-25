@@ -16,11 +16,10 @@
 * Debate sobre las herramientas que se utilizarán en esta primera etapa.
 
 Presentes:
--Valenzuela, Juan Gabriel Soto 
--Fernandez, Claudio Ranses
--Romina Gabriela Navarrete
--
--
+Valenzuela, Juan Gabriel Soto  
+Fernandez, Claudio Ranses  
+Romina Gabriela Navarrete  
+
 
 ### Encuentro 20/04
 
@@ -30,6 +29,6 @@ Presentes:
 * Definimos el entorno de trabajo.
 
 Presentes:
--Valenzuela, Juan Gabriel Soto 
--Fernandez, Claudio Ranses
--Romina Gabriela Navarrete
+Valenzuela, Juan Gabriel Soto  
+Fernandez, Claudio Ranses  
+Romina Gabriela Navarrete  
